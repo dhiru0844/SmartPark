@@ -2,7 +2,7 @@
 
 SmartPark is a Java web application for reserving parking by the hour. A driver can see which hours are available for a particular space, compare the price for today with the price for a future date, and review their bookings. A separate admin dashboard handles slot availability, vehicle check-in, checkout, and booking history.
 
-![SmartPark home page](Screenshots/1.jpg)
+![SmartPark home page](Screenshots/1.jpeg)
 
 ## Booking a parking slot
 
@@ -14,7 +14,7 @@ SmartPark is a Java web application for reserving parking by the hour. A driver 
 
 The payment screen is a demonstration. The booking handler records a successful booking with payment status `Confirmed` locally. It does not contact a payment gateway or verify a bank transaction.
 
-![SmartPark screenshot 2](Screenshots/2.jpg)
+![SmartPark screenshot 2](Screenshots/2.jpeg)
 
 ## Slots and pricing
 
@@ -27,7 +27,7 @@ The setup script creates 20 parking spaces. Slots 1–10 serve two-wheelers and 
 
 For example, three hours for a four-wheeler costs **₹70 today** (₹50 + 2 × ₹10). The same reservation for a future date totals **₹190** (₹70 parking + ₹100 deposit + ₹20 booking fee).
 
-![SmartPark screenshot 3](Screenshots/3.jpg)
+![SmartPark screenshot 3](Screenshots/3.jpeg)
 
 ## Admin dashboard
 
@@ -134,4 +134,4 @@ Maven creates `target/SmartPark.war`. For a separate servlet container, use one 
 | A slot is rejected during booking | Refresh availability for that date and check for a blocked slot or an overlapping reservation. |
 | Port 8080 is already in use | Stop the process using that port, or change the Jetty connector port in `pom.xml` and use the new port in the local URL. |
 
-![SmartPark screenshot 4](Screenshots/4.jpg)
+![SmartPark screenshot 4](Screenshots/4.jpeg)
